@@ -1,70 +1,77 @@
-# Getting Started with Create React App
+# Food Donation Platform
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A full-stack web application that connects food donors with organizations in need, featuring a machine learning-powered demand prediction engine.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+##  Overview
 
-### `npm start`
+This platform allows individuals or businesses to donate surplus food and enables organizations to claim available donations efficiently. The system also includes a machine learning model that predicts food demand to support smarter distribution decisions.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+##  Features
 
-### `npm test`
+###  Authentication
+- User signup and login
+- Role-based access (Donor vs Organization)
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### 🍽 Donation System
+- Donors can create food donations
+- Organizations can view and claim available donations
+- Real-time updates of donation status
 
-### `npm run build`
+###  Machine Learning Prediction Engine
+- Predicts food demand using regression models
+- Built with Scikit-learn, Pandas, and NumPy
+- Evaluated using MAE and MSE metrics
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+###  User Interface
+- Clean, responsive UI built with React and Tailwind CSS
+- Dashboard with role-specific functionality
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Machine Learning Details
 
-### `npm run eject`
+- Model: Linear Regression
+- Features:
+  - Quantity
+  - Location (encoded)
+  - Time (hour of day)
+- Metrics:
+  - Mean Absolute Error (MAE)
+  - Mean Squared Error (MSE)
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 🛠 Tech Stack
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### Frontend
+- React
+- Tailwind CSS
+- React Router
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### Backend
+- FastAPI
+- SQLAlchemy
+- PostgreSQL
 
-## Learn More
+### Machine Learning
+- Scikit-learn
+- Pandas
+- NumPy
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+---
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## 📂 Project Structure
 
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+``` id="y93clu"
+food-donation-platform/
+│
+├── frontend/        # React frontend
+├── server/          # FastAPI backend
+│   ├── ml/          # ML model
+│   ├── models/      # Database models
+│   ├── schemas/     # Pydantic schemas
+│   └── main.py      # API routes
